@@ -1,0 +1,138 @@
+[
+  {
+    "id": "P01",
+    "common_name": "Tall snake plant (Laurentii)",
+    "typical_min_days": 15,
+    "typical_max_days": 25,
+    "check_interval_days": 10,
+    "moisture_rule": "Root zone dry throughout"
+  },
+  {
+    "id": "P02",
+    "common_name": "Fiddle leaf fig",
+    "typical_min_days": 7,
+    "typical_max_days": 10,
+    "check_interval_days": 5,
+    "moisture_rule": "Top 3–5 cm dry"
+  },
+  {
+    "id": "P03",
+    "common_name": "Climbing philodendron (possibly Ceylon Gold)",
+    "typical_min_days": 5,
+    "typical_max_days": 8,
+    "check_interval_days": 4,
+    "moisture_rule": "Top 2–3 cm dry"
+  },
+  {
+    "id": "P04",
+    "common_name": "Lime green philodendron (hybrid uncertain)",
+    "typical_min_days": 5,
+    "typical_max_days": 8,
+    "check_interval_days": 4,
+    "moisture_rule": "Top 2–3 cm dry"
+  },
+  {
+    "id": "P05",
+    "common_name": "Boston fern (sword fern)",
+    "typical_min_days": 2,
+    "typical_max_days": 4,
+    "check_interval_days": 1,
+    "moisture_rule": "Surface starts drying; keep evenly moist"
+  },
+  {
+    "id": "P06",
+    "common_name": "White variegated pothos (N’Joy type)",
+    "typical_min_days": 7,
+    "typical_max_days": 10,
+    "check_interval_days": 5,
+    "moisture_rule": "Top 2–4 cm dry; check reservoir if present"
+  },
+  {
+    "id": "P07",
+    "common_name": "Neon pothos",
+    "typical_min_days": 5,
+    "typical_max_days": 8,
+    "check_interval_days": 4,
+    "moisture_rule": "Top 2–4 cm dry; check reservoir if present"
+  },
+  {
+    "id": "P08",
+    "common_name": "Large variegated pothos",
+    "typical_min_days": 7,
+    "typical_max_days": 10,
+    "check_interval_days": 5,
+    "moisture_rule": "Top 2–4 cm dry; check reservoir if present"
+  },
+  {
+    "id": "P09",
+    "common_name": "Mini ZZ (possibly Zenzi)",
+    "typical_min_days": 18,
+    "typical_max_days": 30,
+    "check_interval_days": 14,
+    "moisture_rule": "Root zone dry throughout"
+  },
+  {
+    "id": "P10",
+    "common_name": "Curly fern",
+    "typical_min_days": 2,
+    "typical_max_days": 4,
+    "check_interval_days": 1,
+    "moisture_rule": "Surface starts drying; keep evenly moist"
+  },
+  {
+    "id": "P11",
+    "common_name": "Mini snake plant (Hahnii type)",
+    "typical_min_days": 15,
+    "typical_max_days": 25,
+    "check_interval_days": 10,
+    "moisture_rule": "Root zone dry throughout"
+  },
+  {
+    "id": "P12",
+    "common_name": "Red stem philodendron (Red Congo type)",
+    "typical_min_days": 7,
+    "typical_max_days": 10,
+    "check_interval_days": 5,
+    "moisture_rule": "Top 2–3 cm dry"
+  },
+  {
+    "id": "P13",
+    "common_name": "Small variegated pothos",
+    "typical_min_days": 7,
+    "typical_max_days": 10,
+    "check_interval_days": 5,
+    "moisture_rule": "Top 2–4 cm dry"
+  },
+  {
+    "id": "P14",
+    "common_name": "Striped leaf philodendron (Birkin)",
+    "typical_min_days": 7,
+    "typical_max_days": 10,
+    "check_interval_days": 5,
+    "moisture_rule": "Top 2–3 cm dry"
+  },
+  {
+    "id": "P15",
+    "common_name": "Anthurium",
+    "typical_min_days": 5,
+    "typical_max_days": 7,
+    "check_interval_days": 3,
+    "moisture_rule": "Top 2 cm dry"
+  },
+  {
+    "id": "P16",
+    "common_name": "Baby rubber plant (likely Peperomia)",
+    "typical_min_days": 10,
+    "typical_max_days": 14,
+    "check_interval_days": 7,
+    "moisture_rule": "Upper portion of root zone dry"
+  },
+  {
+    "id": "P17",
+    "common_name": "Big ZZ plant",
+    "typical_min_days": 18,
+    "typical_max_days": 30,
+    "check_interval_days": 14,
+    "moisture_rule": "Root zone dry throughout"
+  }
+]

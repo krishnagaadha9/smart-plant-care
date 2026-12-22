@@ -1,0 +1,26 @@
+# Private data: photos, watering records and the database never go to GitHub
+local_data/
+*.db
+*.db-*
+*.sqlite*
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[hH][eE][iI][cC]
+*.[hH][eE][iI][fF]
+*.[wW][eE][bB][pP]
+*.zip
+
+# Local settings
+.env
+
+# Generated files
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vite/
+.DS_Store
+Thumbs.db

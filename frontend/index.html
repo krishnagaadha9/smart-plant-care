@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#24412f" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2324412f'/%3E%3Cpath d='M8 24C8 13 14 8 25 7c0 11-5 17-14 15m-3 4c2-6 6-10 11-13' fill='none' stroke='%23fbf7ea' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <title>My Plant Sanctuary</title>
+  </head>
+  <body>
+    <!-- Shown until the app starts, so that a slow or failed start is never a blank page. -->
+    <div id="root">
+      <p id="start-message" style="padding: 2rem 1rem; font: 1.1rem system-ui, sans-serif; color: #24412f">
+        Opening My Plant Sanctuary…
+      </p>
+    </div>
+    <script>
+      function showStartProblem(reason) {
+        var message = document.getElementById('start-message')
+        if (message) message.textContent = 'The app could not start on this device. Reload the page. ' + reason
+      }
+      window.addEventListener('error', function (event) {
+        showStartProblem(event.message ? 'Reason: ' + event.message : 'Reason: a part of the app did not load.')
+      }, true)
+      setTimeout(function () {
+        showStartProblem('Check that the computer with the app is awake and on the same Wi-Fi.')
+      }, 15000)
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

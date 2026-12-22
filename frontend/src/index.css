@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Figtree Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Petrona Variable', Georgia, serif;
+
+  --color-cream: #fbf7ea;
+  --color-paper: #fffdf6;
+  --color-sage-100: #e6ecdc;
+  --color-sage-200: #d0dbc3;
+  --color-sage-400: #8fa585;
+  --color-moss: #466349;
+  --color-forest: #24412f;
+  --color-ink: #1d2b22;
+  --color-clay: #8f4423;
+  --color-clay-soft: #f7e4d3;
+}
+
+@layer base {
+  body {
+    @apply bg-cream font-sans text-ink antialiased;
+  }
+
+  button:not(:disabled),
+  select,
+  label:has(input[type='radio']) {
+    cursor: pointer;
+  }
+
+  /* iPhones otherwise draw date and time boxes wider than the form. */
+  input[type='date'],
+  input[type='time'] {
+    appearance: none;
+    min-width: 0;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-clay);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .button-main {
+    @apply min-h-11 rounded-lg bg-forest px-4 py-2 font-semibold text-cream hover:bg-moss disabled:opacity-60;
+  }
+
+  .button-quiet {
+    @apply min-h-11 rounded-lg border border-sage-400 px-4 py-2 font-semibold text-forest hover:bg-sage-100 disabled:opacity-60;
+  }
+
+  .button-text {
+    @apply min-h-11 rounded-lg px-2 font-semibold underline underline-offset-4 disabled:opacity-60;
+  }
+
+  .field {
+    @apply mt-1 block min-h-11 w-full rounded-lg border border-sage-400 bg-white px-3 py-2 text-ink;
+  }
+}
